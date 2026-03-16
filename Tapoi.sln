@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tapoi.Api", "Tapoi.Api\Tapoi.Api.csproj", "{05165C6D-C6B4-4377-8FA8-48423EC90367}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tapoi.Application", "Tapoi.Application\Tapoi.Application.csproj", "{3E1D692E-E5E6-478F-90DD-7180B133334E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tapoi.Domain", "Tapoi.Domain\Tapoi.Domain.csproj", "{C1CF8673-9CCE-4FA1-9258-27B41DF8E2FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tapoi.Infrastructure", "Tapoi.Infrastructure\Tapoi.Infrastructure.csproj", "{A506E89E-7106-4286-9E6C-FC71F069CD32}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{05165C6D-C6B4-4377-8FA8-48423EC90367}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05165C6D-C6B4-4377-8FA8-48423EC90367}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05165C6D-C6B4-4377-8FA8-48423EC90367}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05165C6D-C6B4-4377-8FA8-48423EC90367}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E1D692E-E5E6-478F-90DD-7180B133334E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E1D692E-E5E6-478F-90DD-7180B133334E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E1D692E-E5E6-478F-90DD-7180B133334E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E1D692E-E5E6-478F-90DD-7180B133334E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1CF8673-9CCE-4FA1-9258-27B41DF8E2FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1CF8673-9CCE-4FA1-9258-27B41DF8E2FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1CF8673-9CCE-4FA1-9258-27B41DF8E2FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1CF8673-9CCE-4FA1-9258-27B41DF8E2FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A506E89E-7106-4286-9E6C-FC71F069CD32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A506E89E-7106-4286-9E6C-FC71F069CD32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A506E89E-7106-4286-9E6C-FC71F069CD32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A506E89E-7106-4286-9E6C-FC71F069CD32}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
